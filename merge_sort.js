@@ -1,12 +1,23 @@
 export function mergeSort(arr) {
 
-	//base case
+	if(arr.length <= 1) {
+		return arr
+	} else {
+		var n = arr.slice(0, arr.length/2)
+		var m = arr.slice(arr.length/2, arr.length)
 
-	//body
-	
+		merge(mergesort(n), mergeSort(m))
+		
+	}
 }
 
-mergeSort([])
-mergeSort([3])
-mergeSort([1,2,3,4])
-mergeSort([5,7,13,9,4])
+export function merge(arr1, arr2) {
+
+	
+	return sortedArr
+}
+
+console.log(mergeSort([]))
+console.log(mergeSort([3]))
+console.log(mergeSort([1,2,3,4]))
+console.log(mergeSort([5,7,13,9,4]))
